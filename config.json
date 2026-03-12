@@ -1,0 +1,20 @@
+{
+  "bot_token": "8759162299:AAEWBQ9E4hZxrvjGCl55sHi64Tj4VIr6-7o",
+  "admin_id": 5927517909,
+  "project_add_price": 1000,
+  "bonus_amount": 50000,
+  "vip_price": 1000000,
+  "auto_refresh_interval_minutes": 1,
+  "openbudget_proxy_url": "",
+  "openbudget_proxy_username": "",
+  "openbudget_proxy_password": "",
+  "captcha_proxy_url": "",
+  "captcha_proxy_username": "",
+  "captcha_proxy_password": "",
+  "proxy_url": "",
+  "proxy_username": "",
+  "proxy_password": "",
+  "access_captcha": "czBlNzJrNzJyNzJlMzl0",
+  "two_captcha_api_key": "7bf660e24a50cfbffb1a3ef8db018f60",
+  "anti_captcha_api_key": ""
+}
